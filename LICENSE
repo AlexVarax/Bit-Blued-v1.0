@@ -173,26 +173,37 @@
       incurred by, or claims asserted against, such Contributor by reason
       of your accepting any such warranty or additional liability.
 
-   END OF TERMS AND CONDITIONS
+   LEGAL AND ETHICAL NOTICE  
+    
+    This steganography software is provided for educational, research, and personal privacy purposes only. The author (Alexey R. Varaksin) does not endorse, promote, or support the use of this software for any illegal activities, including but not limited to:
+    - Distribution of child sexual abuse material (CSAM),
+    - Terrorist or extremist propaganda,
+    - Money laundering,
+    - Unauthorized data concealment,
+    - Any other criminal acts.
+    
+    By downloading, installing, or using this software, you agree to comply with all applicable laws and regulations in your jurisdiction. Any use of this software for illegal purposes is strictly prohibited and constitutes a violation of these terms.
+    
+    This software may be subject to regulation under:
+    - **Russia**: Federal Law No. 139-FZ "On Amendments to the Criminal Code of the Russian Federation" (regulating cryptographic tools),
+    - **Russia**: Federal Law No. 149-FZ "On Information, Information Technologies and Protection of Information",
+    - **Russia**: Federal Law No. 187-FZ "On Security",
+    - **USA**: Export Administration Regulations (EAR), 15 CFR § 774 (dual-use items, including steganography),
+    - **International**: Wassenaar Arrangement on Export Controls for Conventional Arms and Dual-Use Goods and Technologies.
+    
+    You are solely responsible for ensuring compliance with local laws. The author disclaims any liability for misuse in jurisdictions where such use is prohibited.
+    
+    The software is distributed "AS IS", without warranties of any kind, either express or implied, including but not limited to implied warranties of merchantability, fitness for a particular purpose, or non-infringement. The author shall not be liable for any damages, losses, or   consequences arising from the use or misuse of this software. (See Section 7 and 8 of Apache License 2.0.)
+    
+    Intended Use Cases:
+    - Academic research in information security,
+    - Digital watermarking and copyright protection,
+    - Secure personal communication,
+    - Privacy preservation in high-risk environments.
+    
+    The author reserves the right to modify or remove this software at any time for any reason. This project is not affiliated with any government, law enforcement, or intelligence agency.
 
-   APPENDIX: How to apply the Apache License to your work.
-
-      To apply the Apache License to your work, attach the following
-      boilerplate notice, with the fields enclosed by brackets "[]"
-      replaced with your own identifying information. (Don't include
-      the brackets!)  The text should be enclosed in the appropriate
-      comment syntax for the file format. We also recommend that a
-      file or class name and description of purpose be included on the
-      same "printed page" as the copyright notice for easier
-      identification within third-party archives.
-
-   Copyright [yyyy] [name of copyright owner]
-
-   Licensed under the Apache License, Version 2.0 (the "License");
-   you may not use this file except in compliance with the License.
-   You may obtain a copy of the License at
-
-       http://www.apache.org/licenses/LICENSE-2.0
+   Copyright 2025 Alexey R. Varaksin
 
    Unless required by applicable law or agreed to in writing, software
    distributed under the License is distributed on an "AS IS" BASIS,
