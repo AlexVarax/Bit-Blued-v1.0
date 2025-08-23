@@ -7,7 +7,6 @@ Bit-blued – это консольное стеганографическое �
 This steganography tool is released under the Apache License 2.0 for **educational, research, and personal privacy purposes only**.
 
 ### ❌ Prohibited Uses:
-- Distribution of child sexual abuse material (CSAM),
 - Terrorist or extremist propaganda,
 - Illegal data concealment,
 - Any criminal activity.
